@@ -4,35 +4,32 @@
 # Push to `main` and GitHub Actions rebuilds and deploys your card.
 # ⚠️  This repository is public: only add details you are happy to share.
 
-template: minimal # minimal | professional | creative
+template: creative # minimal | professional | creative
 
 site:
-  lang: en # en | es
+  lang: es # en | es
   credit: true
 
 profile:
-  first_name: Ada
-  last_name: Lovelace
+  first_name: Manuel
+  last_name: Chica López
   title: Software Engineer
-  company: Analytical Engines Ltd.
-  location: London, UK
-  bio: I write programs for machines that don't exist yet. Let's talk about compilers, coffee and open source.
+  company: Freelance
+  location: Sevilla, España
+  bio: Últimamente construyo pequeñas y útiles herramientas open-source, como esta tarjeta. 
   avatar: "" # e.g. assets/avatar.jpg — empty shows your initials
 
 contact:
   email: ada@example.com
-  phone: "+44 20 0000 0000"
+  phone: ""
   website: https://example.com
 
 links:
   - type: linkedin
-    url: https://www.linkedin.com/in/your-handle
+    url: https://www.linkedin.com/in/manuel-chica-lopez
     featured: true
   - type: github
-    url: https://github.com/your-handle
-  - type: calendar
-    url: https://cal.com/your-handle
-    label: Book a meeting
+    url: https://github.com/manchilop
 
 theme:
-  accent: "#2563eb"
+  accent: "#facc15"
