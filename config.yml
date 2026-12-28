@@ -17,12 +17,12 @@ profile:
   company: Freelance
   location: Sevilla, España
   bio: Últimamente construyo pequeñas y útiles herramientas open-source, como esta tarjeta. 
-  avatar: "" # e.g. assets/avatar.jpg — empty shows your initials
+  avatar: "assets/PictureB.jpg" # e.g. assets/avatar.jpg — empty shows your initials
 
 contact:
-  email: ada@example.com
+  email: manuchicalopez@gmail.com
   phone: ""
-  website: https://example.com
+  website: 
 
 links:
   - type: linkedin
